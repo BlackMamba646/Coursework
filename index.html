@@ -183,9 +183,9 @@
             <div class="lesson-card" v-for="lesson in sortedLessons" v-bind:key="lesson._id">
                 <!-- image is served by the Express static-file middleware (GET /images/...) -->
                 <img v-bind:src="API_URL + '/images/' + lesson.image" v-bind:alt="lesson.topic">
-                <h3><i v-bind:class="'fas ' + lesson.icon"></i>{{ lesson.topic }}</h3>
-                <p><i class="fas fa-map-marker-alt"></i> {{ lesson.location }}</p>
-                <p class="price">£{{ lesson.price }}</p>
+                <h3><i v-bind:class="'fas ' + lesson.icon"></i>Subject: {{ lesson.topic }}</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Location: {{ lesson.location }}</p>
+                <p class="price">Price: £{{ lesson.price }}</p>
                 <!-- green when spaces are left, red when sold out -->
                 <p v-bind:class="['spaces', spacesLeft(lesson) > 0 ? 'available' : '']">
                     Spaces: {{ spacesLeft(lesson) }}
