@@ -1,0 +1,11 @@
+node_modules/
+.env
+# old lab exercises (not part of the coursework app)
+Lab week */
+app.js
+app1.js
+app2.js
+app3.js
+package.json
+package-lock.json
+static/
